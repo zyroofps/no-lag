@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "farmlag",
+  "version": "0.4.0",
+  "name": "Farm Lag Reducer",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.farmlag.FarmLag"],
+    "client": ["com.farmlag.FarmLagClient"]
+  },
+  "mixins": ["farmlag.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
