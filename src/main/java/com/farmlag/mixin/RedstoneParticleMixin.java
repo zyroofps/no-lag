@@ -7,7 +7,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-@Mixin(RedStoneWireBlock.class)
+@Mixin(RedstoneWireBlock.class)
 public class RedstoneParticleMixin {
     @Inject(method = "animateTick", at = @At("HEAD"), cancellable = true)
     private void farmlag$noParticles(CallbackInfo ci) {
